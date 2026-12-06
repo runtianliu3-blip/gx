@@ -1591,7 +1591,6 @@ window.STUDENT_SEED = {
     url.pathname = `${url.pathname.replace(/\/+$/u, '')}/api/quote`;
     url.search = '';
     url.hash = '';
-    if (previous) url.searchParams.set('previous', previous);
 
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 2800);
